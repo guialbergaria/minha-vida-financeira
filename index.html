@@ -1,1 +1,51 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#365C60"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><title>Minha Vida Financeira</title><style>*{box-sizing:border-box}body{margin:auto;max-width:760px;padding:14px;background:#F3F6F5;color:#304D50;font:14px system-ui}h2{margin:0}h3{font-size:16px}small{color:#627C79}section{background:white;border:1px solid #DFE8E5;border-radius:12px;padding:13px;margin:10px 0}.hero{background:#365C60;color:white;padding:18px;border-radius:14px;margin:12px 0}.hero small{color:#D6E5E3}.big{font-size:28px;font-weight:bold}.grid,nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}button{border:0;border-radius:8px;padding:10px;background:#E3EBE8;color:#365C60;font:inherit;font-weight:600;cursor:pointer}nav button{font-size:clamp(9px,2.7vw,11px);padding:12px 0;white-space:nowrap;min-width:0}.active,.primary{background:#648F83;color:white}input,select,textarea{width:100%;min-width:0;padding:10px;border:1px solid #D3E0DC;border-radius:8px;background:white;color:#304D50;font:inherit}label{display:block;margin:9px 0 4px;font-size:12px}.line{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:8px 0}.full{width:100%;margin-top:8px}.green{color:#548A73}.red{color:#B66E6B}.track{height:9px;background:#E3EBE8;border-radius:8px;overflow:hidden}.track i{display:block;height:100%;background:#8CB6A5}.item{border-bottom:1px solid #E3EBE8;padding:8px 0}.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}.days button{padding:8px 0}.danger{color:#A25E5B;background:#F6E8E6}details summary{cursor:pointer;font-weight:600} .chart{display:flex;gap:8px;overflow:auto;align-items:end}.col{min-width:65px;flex:1;text-align:center;font-size:10px}.bars{height:120px;display:flex;align-items:end;justify-content:center;gap:4px}.bars i{width:20px;border-radius:4px 4px 0 0}</style><body><main id="app">Abrindo armazenamento…</main><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#365C60">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<title>Minha Vida Financeira</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:760px;padding:14px;background:#F3F6F5;color:#304D50;font:14px system-ui}
+h2{margin:0}
+h3{font-size:16px}
+small{color:#627C79}
+section{background:white;border:1px solid #DFE8E5;border-radius:12px;padding:13px;margin:10px 0}
+.hero{background:#365C60;color:white;padding:18px;border-radius:14px;margin:12px 0}
+.hero small{color:#D6E5E3}
+.big{font-size:28px;font-weight:bold}
+.grid,nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:#F3F6F5;padding:6px 0}
+button{border:0;border-radius:8px;padding:10px;background:#E3EBE8;color:#365C60;font:inherit;font-weight:600;cursor:pointer}
+nav button{font-size:clamp(9px,2.7vw,11px);padding:12px 0;white-space:nowrap;min-width:0}
+.active,.primary{background:#648F83;color:white}
+input,select,textarea{width:100%;min-width:0;padding:10px;border:1px solid #D3E0DC;border-radius:8px;background:white;color:#304D50;font:inherit}
+label{display:block;margin:9px 0 4px;font-size:12px}
+.line{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:8px 0}
+.full{width:100%;margin-top:8px}
+.green{color:#548A73}
+.red{color:#B66E6B}
+.track{height:9px;background:#E3EBE8;border-radius:8px;overflow:hidden}
+.track i{display:block;height:100%;background:#8CB6A5}
+.item{border-bottom:1px solid #E3EBE8;padding:8px 0}
+.calendar-controls{display:grid;grid-template-columns:auto minmax(0,1.5fr) minmax(0,1fr) auto;gap:4px;align-items:center;margin-bottom:8px}
+.calendar-controls select{padding:8px 4px;font-size:16px}
+.calendar .days button{min-height:36px}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}
+.days button{padding:8px 0}
+.danger{color:#A25E5B;background:#F6E8E6}
+details summary{cursor:pointer;font-weight:600}
+.chart{display:flex;gap:8px;overflow:auto;align-items:end}
+.col{min-width:65px;flex:1;text-align:center;font-size:10px}
+.bars{height:120px;display:flex;align-items:end;justify-content:center;gap:4px}
+.bars i{width:20px;border-radius:4px 4px 0 0}
+</style>
+</head>
+<body>
+<main id="app">Abrindo armazenamento…</main>
+<script src="app.js"></script>
+</body>
+</html>
